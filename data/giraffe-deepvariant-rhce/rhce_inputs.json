@@ -1,0 +1,25 @@
+{
+    "GiraffeDeepVariant.INPUT_READ_FILE_1": "rhce_data/HG002.chr1_25053647_25685365.R1.fastq.gz",
+    "GiraffeDeepVariant.INPUT_READ_FILE_2": "rhce_data/HG002.chr1_25053647_25685365.R2.fastq.gz",
+  
+    "GiraffeDeepVariant.GBZ_FILE": "rhce_data/hprc-v1.0-mc-grch38.chr1_25053647_25685365.gbz",
+    "GiraffeDeepVariant.MIN_FILE": "rhce_data/hprc-v1.0-mc-grch38.chr1_25053647_25685365.shortread.withzip.min",
+    "GiraffeDeepVariant.DIST_FILE": "rhce_data/hprc-v1.0-mc-grch38.chr1_25053647_25685365.dist",
+    "GiraffeDeepVariant.ZIPCODES_FILE": "rhce_data/hprc-v1.0-mc-grch38.chr1_25053647_25685365.shortread.zipcodes",
+
+    "GiraffeDeepVariant.PATH_LIST_FILE": "rhce_data/ref.paths.list.txt",
+  
+    "GiraffeDeepVariant.SAMPLE_NAME": "HG002",
+  
+    "GiraffeDeepVariant.OUTPUT_GAF": true,
+    "GiraffeDeepVariant.OUTPUT_SINGLE_BAM": false,
+  
+    "GiraffeDeepVariant.DV_MODEL_TYPE": "WGS",
+    "GiraffeDeepVariant.DV_NO_GPU_DOCKER": "google/deepvariant:1.8.0",
+    "GiraffeDeepVariant.VG_DOCKER": "quay.io/vgteam/vg:v1.64.0",
+  
+    "GiraffeDeepVariant.MAP_CORES": 1,
+    "GiraffeDeepVariant.MAP_MEM": 2,
+    "GiraffeDeepVariant.CALL_CORES": 1,
+    "GiraffeDeepVariant.CALL_MEM": 2
+  }
